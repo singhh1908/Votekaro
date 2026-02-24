@@ -1,0 +1,330 @@
+/* ================= GLOBAL ================= */
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f1f5f9;
+}
+
+/* ================= LAYOUT ================= */
+
+.citizen-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ================= SIDEBAR ================= */
+
+.sidebar {
+  width: 260px;
+  background: linear-gradient(180deg, #0f172a, #1e293b);
+  color: #e2e8f0;
+  padding: 35px 22px;
+  box-shadow: 6px 0 20px rgba(0, 0, 0, 0.15);
+}
+
+.sidebar h2 {
+  margin-bottom: 40px;
+  font-size: 22px;
+  text-align: center;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 13px 16px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 0.3s ease;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.sidebar li:hover {
+  background: rgba(99, 102, 241, 0.2);
+  transform: translateX(6px);
+}
+
+/* ================= MAIN ================= */
+
+.main-content {
+  flex: 1;
+  padding: 40px;
+  background: linear-gradient(135deg, #e0e7ff, #f8fafc);
+}
+
+/* ================= TOPBAR ================= */
+
+.topbar {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 35px;
+  color: #1e293b;
+}
+
+/* ================= DASHBOARD WRAPPER ================= */
+
+.dashboard-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+/* ================= CARDS ================= */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* ================= SECOND ROW ================= */
+
+.dashboard-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+}
+
+.dashboard-box {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ================= PROGRESS BAR ================= */
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #e2e8f0;
+  border-radius: 10px;
+  margin: 18px 0;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #6366f1, #4f46e5);
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+/* ================= BUTTONS ================= */
+
+.dashboard-box button {
+  display: block;
+  width: 100%;
+  margin-top: 14px;
+  padding: 11px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #6366f1, #4f46e5);
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.dashboard-box button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(79, 70, 229, 0.3);
+}
+
+/* ================= RECENT ACTIVITY ================= */
+
+.dashboard-section {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.activity-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 18px;
+}
+
+.activity-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 15px;
+}
+
+/* ================= COUNTDOWN ================= */
+
+.countdown-box {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+  padding: 40px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(79, 70, 229, 0.35);
+}
+
+.countdown-box h1 {
+  font-size: 44px;
+  margin: 12px 0;
+}
+
+/* ================= SECTION BOX ================= */
+
+.section-box {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ================= STATUS GRID ================= */
+
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 22px;
+}
+
+.status-card {
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  color: white;
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.status-card h4 {
+  margin-bottom: 10px;
+}
+
+.active {
+  color: #22c55e;
+  font-weight: bold;
+}
+
+/* ================= REPORT FORM ================= */
+
+.report-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.report-form input,
+.report-form select,
+.report-form textarea {
+  padding: 13px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.report-form input:focus,
+.report-form select:focus,
+.report-form textarea:focus {
+  border-color: #6366f1;
+  outline: none;
+  box-shadow: 0 0 8px rgba(99, 102, 241, 0.25);
+}
+
+/* ================= TABLE ================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 22px;
+}
+
+table th {
+  background: #4f46e5;
+  color: white;
+  padding: 13px;
+}
+
+table td {
+  padding: 13px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: center;
+}
+
+table tr:hover {
+  background: #f1f5f9;
+}
+
+/* ================= DISCUSSION ================= */
+
+.discussion-box {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.discussion-box input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+}
+
+.discussion-box button {
+  padding: 12px 18px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.comment-item {
+  background: #f8fafc;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+  .citizen-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    text-align: center;
+  }
+
+  .sidebar li {
+    display: inline-block;
+    margin: 6px;
+  }
+
+  .dashboard-row {
+    grid-template-columns: 1fr;
+  }
+
+  .main-content {
+    padding: 22px;
+  }
+}

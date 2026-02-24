@@ -1,0 +1,109 @@
+/* ================= FULL PAGE BACKGROUND ================= */
+
+.register-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(140deg, #1e3c72, #2a5298, #6dd5ed);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ================= GLASS STYLE CARD ================= */
+
+.register-box {
+  width: 440px;
+  padding: 45px;
+  border-radius: 22px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+
+  margin: 60px;
+  color: #0f1f4b;
+}
+
+/* ================= TITLE ================= */
+
+.register-box h2 {
+  text-align: center;
+  margin-bottom: 28px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* ================= FORM LABELS ================= */
+
+.register-box label {
+  display: block;
+  margin-top: 16px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ================= INPUT FIELDS ================= */
+
+.register-box input,
+.register-box select {
+  width: 100%;
+  padding: 13px;
+  margin-top: 7px;
+  border-radius: 12px;
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.35);
+
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+/* Focus Animation */
+
+.register-box input:focus,
+.register-box select:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 10px rgba(79, 70, 229, 0.35);
+}
+
+/* ================= TERMS CHECKBOX ================= */
+
+.policy-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+.policy-check input {
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+}
+
+/* ================= SUBMIT BUTTON ================= */
+
+.register-btn {
+  width: 100%;
+  padding: 13px;
+  border-radius: 12px;
+  border: none;
+
+  background: linear-gradient(140deg, #4f46e5, #6366f1);
+  color: #ffffff;
+
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.register-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
